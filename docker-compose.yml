@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    container_name: devops-fase1-api
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=development
+    restart: unless-stopped
