@@ -7,7 +7,6 @@ from pydantic import BaseModel, Field
 
 from app.services import calcular_indicador_disponibilidade, classificar_status
 
-
 app = FastAPI(
     title="DevOps Fase 1 API",
     description="API exemplo para demonstrar CI, testes automatizados e IaC.",

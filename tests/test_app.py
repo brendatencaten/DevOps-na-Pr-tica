@@ -1,11 +1,10 @@
 """Testes da API e da camada de serviços."""
 
-from fastapi.testclient import TestClient
 import pytest
+from fastapi.testclient import TestClient
 
 from app.main import app
 from app.services import calcular_indicador_disponibilidade, classificar_status
-
 
 client = TestClient(app)
 

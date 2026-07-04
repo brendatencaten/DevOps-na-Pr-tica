@@ -9,7 +9,7 @@ Projeto profissional desenvolvido para a **Fase 1 — Configuração e Automaç�
 - scripts de Infraestrutura como Código com Terraform;
 - estrutura organizada para evolução em fases futuras.
 
-> Repositório GitHub: **substituir pelo link do seu repositório após criar no GitHub**.
+> Repositório GitHub: https://github.com/brendatencaten/DevOps-na-Pr-tica.
 
 ---
 

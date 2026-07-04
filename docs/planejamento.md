@@ -105,10 +105,8 @@ Ferramentas utilizadas:
 
 ## 9. Link do repositório
 
-Substituir após criar o repositório no GitHub:
-
 ```text
-https://github.com/SEU-USUARIO/devops-fase1-profissional
+https://github.com/brendatencaten/DevOps-na-Pr-tica
 ```
 
 ---
